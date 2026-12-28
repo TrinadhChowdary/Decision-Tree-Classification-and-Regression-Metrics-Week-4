@@ -1,0 +1,9 @@
+BOUNDARY TEST RESULTS
+---------------------
+PASSED: Empty input
+PASSED: Single value
+PASSED: Zero values
+PASSED: Negative values
+PASSED: Duplicate values
+PASSED: Mismatched input lengths
+PASSED: NaN values
