@@ -1,0 +1,11 @@
+REGRESSION METRICS
+------------------
+MAE: 10.0000
+MSE: 100.0000
+RMSE: 10.0000
+R2: 0.9800
+
+Observation:
+MAE represents the average absolute prediction error.
+RMSE gives more weight to larger prediction errors.
+R2 indicates how well the predictions explain the actual values.
